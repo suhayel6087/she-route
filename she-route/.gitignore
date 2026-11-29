@@ -1,0 +1,19 @@
+# Private database and backups
+*.db
+*.sqlite
+*.sqlite3
+data/backups/
+she-route/data/backups/
+
+# Secret keys
+.secret_key
+she-route/data/.secret_key
+
+# Backup archives
+*.zip
+
+# Local environment
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml

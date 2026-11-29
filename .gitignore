@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Node dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+coverage/
+
+# Android generated files
+.gradle/
+**/.gradle/
+**/build/
+android/.idea/
+
+# Python database files
+*.db-journal
+
+# System files
+.DS_Store
+Thumbs.db
+# Exclude project archives
+*.zip
+

@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    min-height: 100dvh;
+  }
+  body {
+    @apply bg-cream text-navy font-sans antialiased;
+  }
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer components {
+  /* ── Cards ─────────────────────────────────────────── */
+  .card {
+    @apply bg-white rounded-2xl shadow-card p-4 border border-gray-100;
+  }
+  .card-hover {
+    @apply hover:shadow-card-hover transition-shadow duration-200;
+  }
+
+  /* ── Buttons ────────────────────────────────────────── */
+  .btn-primary {
+    @apply w-full py-3.5 rounded-xl font-semibold text-white text-base
+           bg-teal hover:bg-teal-dark active:scale-95
+           transition-all duration-150 shadow-sm;
+  }
+  .btn-secondary {
+    @apply w-full py-3 rounded-xl font-semibold text-teal text-base
+           border-2 border-teal hover:bg-teal/5 active:scale-95
+           transition-all duration-150;
+  }
+  .btn-danger {
+    @apply py-2 px-4 rounded-xl font-medium text-white text-sm
+           bg-risk hover:bg-red-700 active:scale-95
+           transition-all duration-150;
+  }
+  .btn-ghost {
+    @apply py-2 px-4 rounded-xl font-medium text-navy-lighter text-sm
+           hover:bg-gray-100 active:scale-95 transition-all duration-150;
+  }
+  .btn-sm {
+    @apply py-2 px-4 rounded-lg font-medium text-sm;
+  }
+
+  /* ── Form inputs ────────────────────────────────────── */
+  .input {
+    @apply w-full px-4 py-3 rounded-xl border border-gray-200 bg-white
+           text-navy placeholder-gray-400 text-sm
+           focus:outline-none focus:ring-2 focus:ring-teal/40 focus:border-teal
+           transition-all duration-150;
+  }
+  .label {
+    @apply block text-xs font-semibold text-navy-lighter uppercase tracking-wide mb-1.5;
+  }
+  .select {
+    @apply input appearance-none cursor-pointer;
+  }
+  .textarea {
+    @apply input resize-none;
+  }
+
+  /* ── Badges ─────────────────────────────────────────── */
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold;
+  }
+  .badge-teal    { @apply badge bg-teal/10 text-teal-dark; }
+  .badge-safe    { @apply badge bg-safe/10 text-safe; }
+  .badge-caution { @apply badge bg-caution/10 text-amber-700; }
+  .badge-risk    { @apply badge bg-risk/10 text-risk; }
+  .badge-purple  { @apply badge bg-lavender/10 text-lavender-dark; }
+  .badge-gray    { @apply badge bg-gray-100 text-gray-600; }
+
+  /* ── Page shell ─────────────────────────────────────── */
+  .page {
+    @apply flex flex-col min-h-dvh bg-cream;
+  }
+  .page-content {
+    @apply flex-1 overflow-y-auto pb-24 px-4 pt-2;
+  }
+  .section-title {
+    @apply text-xs font-bold text-navy-lighter uppercase tracking-widest mb-3 mt-5;
+  }
+
+  /* ── Metric tiles ───────────────────────────────────── */
+  .metric-tile {
+    @apply card flex flex-col items-center justify-center py-4 text-center;
+  }
+  .metric-value {
+    @apply text-2xl font-bold text-navy;
+  }
+  .metric-label {
+    @apply text-xs text-gray-500 mt-0.5;
+  }
+
+  /* ── List items ─────────────────────────────────────── */
+  .list-item {
+    @apply card card-hover flex items-center gap-3 cursor-pointer mb-3;
+  }
+
+  /* ── Gradient header ────────────────────────────────── */
+  .grad-header {
+    @apply bg-gradient-to-r from-navy to-navy-light text-white px-4 pt-14 pb-6 rounded-b-3xl;
+  }
+}
+
+/* Safe area insets for iPhone */
+.safe-top    { padding-top:    env(safe-area-inset-top); }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+
+/* Smooth scrolling */
+html { scroll-behavior: smooth; }
+
+/* Hide scrollbar on mobile panels */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }

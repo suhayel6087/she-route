@@ -1,0 +1,11 @@
+streamlit>=1.50
+folium>=0.17
+streamlit-folium>=0.25
+pandas>=2.0
+networkx>=3.2
+numpy>=1.26
+altair>=5.0
+starlette>=0.37
+uvicorn>=0.29
+requests>=2.31
+itsdangerous>=2.1
